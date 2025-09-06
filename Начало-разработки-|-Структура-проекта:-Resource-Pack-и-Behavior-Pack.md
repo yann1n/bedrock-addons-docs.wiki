@@ -112,39 +112,6 @@ manifest.json — это центральный конфигурационный
 
 Это делается в файле manifest.json только пакета поведения (BP) через блок dependencies. В этот блок добавляется ссылка на UUID из header'а пакета ресурсов.
 
-**Пример manifest.json для millida_super_sword_bp:**
-
-
-`{
-  "format_version": 2,
-  "header": {
-    "name": "Super Sword BP",
-    "description": "Behavior Pack for the Super Sword addon",
-    "uuid": "UUID-ДЛЯ-BEHAVIOR-PACK-HEADER",
-    "version": [ 1, 0, 0 ],
-    "min_engine_version": [ 1, 20, 30 ]
-  },
-  "modules": [
-    {
-      "type": "data",
-      "uuid": "UUID-ДЛЯ-BEHAVIOR-PACK-MODULE",
-      "version": [ 1, 0, 0 ]
-    }
-  ],
-  "dependencies": [
-    {
-      "uuid": "UUID-ИЗ-RESOURCE-PACK-HEADER",
-      "version": [ 1, 0, 0 ]
-    }
-  ],
-  "capabilities": [
-    "scripting"
-  ],
-  "metadata": {
-    "authors": [ "Millida" ],
-    "license": "MIT"
-  }
-}`
 
 ## Дополнительная информация и официальная справка:
 
